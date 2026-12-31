@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/text_background"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/navy"
+        android:gravity="center_vertical"
+        android:minHeight="72dp"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/spacing_md"
+        android:paddingTop="@dimen/spacing_sm"
+        android:paddingEnd="@dimen/spacing_md"
+        android:paddingBottom="@dimen/spacing_sm">
+
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:contentDescription="@string/app_header_icon_description"
+            android:importantForAccessibility="yes"
+            android:src="@drawable/ic_receipt" />
+
+        <TextView
+            android:id="@+id/appHeaderTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_sm"
+            android:layout_weight="1"
+            android:accessibilityHeading="true"
+            android:focusable="true"
+            android:text="@string/app_name"
+            android:textAppearance="@style/TextAppearance.ApplianceLoop.Title"
+            android:textColor="@color/white_surface" />
+
+        <ImageButton
+            android:id="@+id/backupAction"
+            android:layout_width="@dimen/control_height"
+            android:layout_height="@dimen/control_height"
+            android:layout_marginStart="@dimen/spacing_sm"
+            android:background="@drawable/header_action_selector"
+            android:contentDescription="@string/backup_action_description"
+            android:importantForAccessibility="yes"
+            android:minWidth="@dimen/control_min_width"
+            android:minHeight="@dimen/control_height"
+            android:scaleType="center"
+            android:src="@drawable/ic_backup" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="ifContentScrolls"
+        android:scrollbars="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_md">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:accessibilityHeading="true"
+                        android:text="@string/my_appliances"
+                        android:textAppearance="@style/TextAppearance.ApplianceLoop.Headline" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/spacing_xs"
+                        android:text="@string/my_appliances_subtitle"
+                        android:textAppearance="@style/TextAppearance.ApplianceLoop.Caption" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/addApplianceButton"
+                    style="@style/Widget.ApplianceLoop.Button"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/control_height"
+                    android:layout_marginStart="@dimen/spacing_sm"
+                    android:text="@string/add_appliance"
+                    android:textAllCaps="false" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:background="@drawable/card_navy"
+                android:minHeight="112dp"
+                android:orientation="vertical"
+                android:padding="@dimen/spacing_md">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/warranty_overview"
+                    android:textAppearance="@style/TextAppearance.ApplianceLoop.Title"
+                    android:textColor="@color/white_surface" />
+
+                <TextView
+                    android:id="@+id/warrantyOverviewText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_sm"
+                    android:text="@string/warranty_overview_placeholder"
+                    android:textAppearance="@style/TextAppearance.ApplianceLoop.Body"
+                    android:textColor="@color/mint" />
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/applianceSearch"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/control_height"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:background="@drawable/search_field"
+                android:hint="@string/search_appliances"
+                android:imeOptions="actionSearch"
+                android:inputType="text"
+                android:minHeight="@dimen/control_height"
+                android:paddingStart="@dimen/spacing_md"
+                android:paddingEnd="@dimen/spacing_md"
+                android:textAppearance="@style/TextAppearance.ApplianceLoop.Body"
+                android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_secondary" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_sm"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/status_filter"
+                    android:textAppearance="@style/TextAppearance.ApplianceLoop.Body" />
+
+                <Spinner
+                    android:id="@+id/statusSelector"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/control_height"
+                    android:layout_marginStart="@dimen/spacing_sm"
+                    android:layout_weight="1"
+                    android:background="@drawable/search_field"
+                    android:entries="@array/appliance_statuses"
+                    android:minHeight="@dimen/control_height"
+                    android:paddingStart="@dimen/spacing_sm"
+                    android:paddingEnd="@dimen/spacing_sm"
+                    android:spinnerMode="dropdown" />
+
+                <Button
+                    android:id="@+id/resetFiltersButton"
+                    style="@style/Widget.ApplianceLoop.Button"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/control_height"
+                    android:layout_marginStart="@dimen/spacing_sm"
+                    android:text="@string/reset_filters"
+                    android:textAllCaps="false" />
+            </LinearLayout>
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:background="@color/white_surface">
+
+                <ListView
+                    android:id="@+id/applianceList"
+                    android:layout_width="match_parent"
+                    android:layout_height="320dp"
+                    android:clipToPadding="false"
+                    android:divider="@color/divider"
+                    android:dividerHeight="1dp"
+                    android:nestedScrollingEnabled="false"
+                    android:padding="@dimen/spacing_xs" />
+
+                <LinearLayout
+                    android:id="@+id/applianceEmptyState"
+                    android:layout_width="match_parent"
+                    android:layout_height="320dp"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/spacing_lg">
+
+                    <ImageView
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:contentDescription="@string/empty_receipt_description"
+                        android:importantForAccessibility="yes"
+                        android:src="@drawable/ic_receipt" />
+
+                    <ImageView
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:layout_marginTop="-20dp"
+                        android:layout_marginStart="44dp"
+                        android:contentDescription="@null"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_checkmark" />
+
+                    <TextView
+                        android:id="@+id/emptyStateTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/spacing_sm"
+                        android:gravity="center"
+                        android:text="@string/no_appliances_yet"
+                        android:textAppearance="@style/TextAppearance.ApplianceLoop.Title" />
+
+                    <TextView
+                        android:id="@+id/emptyStateSubtitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/spacing_xs"
+                        android:gravity="center"
+                        android:text="@string/start_with_purchase_data"
+                        android:textAppearance="@style/TextAppearance.ApplianceLoop.Body"
+                        android:textColor="@color/text_secondary" />
+
+                    <Button
+                        android:id="@+id/emptyAddApplianceButton"
+                        style="@style/Widget.ApplianceLoop.Button"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/control_height"
+                        android:layout_marginTop="@dimen/spacing_md"
+                        android:text="@string/add_first_appliance"
+                        android:textAllCaps="false" />
+                </LinearLayout>
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:background="@drawable/card_surface"
+                android:gravity="center_vertical"
+                android:minHeight="64dp"
+                android:orientation="horizontal"
+                android:padding="@dimen/spacing_md">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:contentDescription="@string/local_storage_icon_description"
+                    android:importantForAccessibility="yes"
+                    android:src="@drawable/ic_checkmark" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/spacing_sm"
+                    android:layout_weight="1"
+                    android:text="@string/local_storage_note"
+                    android:textAppearance="@style/TextAppearance.ApplianceLoop.Caption"
+                    android:textColor="@color/text_primary" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_sm"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/enableRemindersButton"
+                    style="@style/Widget.ApplianceLoop.Button"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/control_height"
+                    android:layout_weight="1"
+                    android:text="@string/enable_reminders"
+                    android:textAllCaps="false" />
+
+                <Button
+                    android:id="@+id/notificationSettingsButton"
+                    style="@style/Widget.ApplianceLoop.Button"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/control_height"
+                    android:layout_marginStart="@dimen/spacing_sm"
+                    android:layout_weight="1"
+                    android:text="@string/notification_settings"
+                    android:textAllCaps="false" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_lg"
+                android:layout_marginBottom="@dimen/spacing_md"
+                android:gravity="center"
+                android:text="@string/footer_credit"
+                android:textAppearance="@style/TextAppearance.ApplianceLoop.Caption" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

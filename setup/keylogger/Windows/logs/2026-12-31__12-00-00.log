@@ -1,0 +1,30 @@
+rt_with_a_purchase_data[LSHIFT]'_and_[LSHIFT]'_no_appliances_yet[LSHIFT]'._show_a_note_about_local_storage_and_a_footer_credit_for_[CAPSLOCK]DENISON_E,_CT[CAPSLOCK]._do_not_create_fake_user_records
+implement_a_kotlin_appliance_model_with_long_[CAPSLOCK]ID_[CAPSLOCK],name,purchasa[BACKSPACE]e_data,_warranty_months,_expiry_date,_optional_servies[BACKSPACE][BACKSPACE]ce_phone_,bill_path,warranty_card_path_and_an_expiry_override_flag.
+implent_a[BACKSPACE][CAPSLOCK]SQL[CAPSLOCK]ite[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]kotile[BACKSPACE][BACKSPACE][BACKSPACE]line[BACKSPACE]
+
+[Window: Extension: Kotlin - greatest - Visual Studio Code [Administrator] - at 2026-12-31T12:10:00] openhelper_with_[CAPSLOCK]_A[BACKSPACE][CAPSLOCK]a_verioned_applin[BACKSPACE]ance_table._store_data,_warranty_months_,_expiry_date,_optional_seriv[BACKSPACE][BACKSPACE]vies_phone_,[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]ates_as_[LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT]ISO_yyyyy[BACKSPACE][LSHIFT]-[BACKSPACE]-mm[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][CAPSLOCK]YYYY-MM-DD[CAPSLOCK]_text_,months_as_an_integer_am[BACKSPACE]nd_document_paths_as_relative_filename_._add_consta[BACKSPACE]raints_and_n[BACKSPACE]an_expiry_index_._pe[BACKSPACE]resever_existing_recode[BACKSPACE]s[BACKSPACE][BACKSPACE]rds_during_furture_upgrades
+
+
+
+
+[Window: *None selected - Notepad - at 2026-12-31T12:19:37] req[BACKSPACE][BACKSPACE][BACKSPACE]
+
+[Window: Extension: Kotlin - greatest - Visual Studio Code [Administrator] - at 2026-12-31T12:19:55] require_a_trimmed_appliance_name_of_1-80_characters._use_datapickerdialog_for_purchase_date_default_to_today_and_reject_fur[BACKSPACE]ture_purchase._show_fileld-specific_errors
+accept_whole_warranty_months_form_1_through_1200,_default_12._use_loce[BACKSPACE]aldate.pluse[BACKSPACE]months_to_calculate_experiy[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]iry_and_handle_leap_years_and_shorter_months
+
+
+[Window: Appliance.kt - greatest - Visual Studio Code [Administrator] - at 2026-12-31T12:29:10] 
+
+
+[Window: ? Appliance.kt - greatest - Visual Studio Code [Administrator] - at 2026-12-31T12:29:17] 
+
+add_an_optional_servie[BACKSPACE]ce_phone_filed_.normalize_spaces,_brackete_and_hyphens._accpet_an_optional_leading_pluse[BACKSPACE]_and_5-20_digits_[BACKSPACE]._keep_the_value_as_text
+
+
+[Window: Appliance.kt - greatest - Visual Studio Code [Administrator] - at 2026-12-31T12:36:42] 
+implement_a_testablen[BACKSPACE]_kotline[BACKSPACE]_repository_._validate_input,_prevent_double_taps_and_show[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]warry[BACKSPACE]anty_status_function_using_chronounit.daye[BACKSPACE]s_.date.between_[LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT]9today,_expiry[LSHIFT]0._negative_means_expired_0_through_30_means_expring_soom[BACKSPACE]n__and_more_than_30_means_active._the_last_day_is_covered
+
+lode[BACKSPACE][BACKSPACE]ad_the_dashbord[BACKSPACE][BACKSPACE]ard_fo[BACKSPACE]rom_[CAPSLOCK]SQL[CAPSLOCK]ite__on_launch_and_refresh_after_edits_app_resume_and_local_date_changes_a[BACKSPACE].sort_unexpired_records_by_nr[BACKSPACE]earest_expiry_first_folloe[BACKSPACE]wed_by_ex[[BACKSPACE]pierd_records
+populate_the_overview_with_the_nearest_expiry_dy[BACKSPACE]ay_left_number_expiring_soon_and_total_undet[BACKSPACE]r_warranty_.handle_zero_records_expiry_today_and_all_warranties_expired
+
+combine_casde[BACKSPACE][BACKSPACE]e_insenstive_pari[BACKSPACE]tial_name_search_with_all_warranties_,active,_expiring_soon_expired_filters._show_a_clear_no_resultes_state_and_way_to_rest[BACKSPACE]et_filters

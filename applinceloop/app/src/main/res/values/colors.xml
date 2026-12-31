@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core brand palette. White text on primary-blue and navy meet accessible contrast requirements. -->
+    <color name="navy">#142D51</color>
+    <color name="text_background">#F4F7FC</color>
+    <color name="white_surface">#FFFFFF</color>
+    <color name="primary_blue">#2055DF</color>
+    <color name="mint">#7EE9CA</color>
+
+    <!-- Semantic colours derived from the core palette. -->
+    <color name="text_primary">#142D51</color>
+    <color name="text_secondary">#526B86</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="primary_pressed">#1741B3</color>
+    <color name="focus_outline">#2055DF</color>
+    <color name="disabled_surface">#DDE5F0</color>
+    <color name="disabled_text">#6B7C91</color>
+    <color name="divider">#D7DFEB</color>
+</resources>

@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/text_background"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/navy"
+        android:gravity="center_vertical"
+        android:minHeight="72dp"
+        android:orientation="horizontal"
+        android:padding="@dimen/spacing_md">
+
+        <ImageButton
+            android:id="@+id/detailsBackButton"
+            android:layout_width="@dimen/control_height"
+            android:layout_height="@dimen/control_height"
+            android:background="@drawable/header_action_selector"
+            android:contentDescription="@string/back"
+            android:scaleType="center"
+            android:src="@drawable/ic_launcher_foreground" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_sm"
+            android:layout_weight="1"
+            android:accessibilityHeading="true"
+            android:text="@string/appliance_details"
+            android:textAppearance="@style/TextAppearance.ApplianceLoop.Title"
+            android:textColor="@color/white_surface" />
+
+        <Button
+            android:id="@+id/detailsEditButton"
+            style="@style/Widget.ApplianceLoop.Button"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/control_height"
+            android:text="@string/edit_appliance"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/detailsDeleteButton"
+            style="@style/Widget.ApplianceLoop.Button"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/control_height"
+            android:layout_marginStart="@dimen/spacing_xs"
+            android:text="@string/delete_appliance"
+            android:textAllCaps="false" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_md">
+
+            <TextView
+                android:id="@+id/detailsName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:accessibilityHeading="true"
+                android:textAppearance="@style/TextAppearance.ApplianceLoop.Headline"
+                android:textColor="@color/text_primary" />
+
+            <TextView
+                android:id="@+id/detailsStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_sm"
+                android:background="@drawable/status_badge"
+                android:paddingStart="@dimen/spacing_md"
+                android:paddingTop="@dimen/spacing_xs"
+                android:paddingEnd="@dimen/spacing_md"
+                android:paddingBottom="@dimen/spacing_xs"
+                android:textAppearance="@style/TextAppearance.ApplianceLoop.Body"
+                android:textColor="@color/text_primary" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:background="@drawable/card_surface"
+                android:orientation="vertical"
+                android:padding="@dimen/spacing_md">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/purchase_date_label"
+                    android:textAppearance="@style/TextAppearance.ApplianceLoop.Caption" />
+
+                <TextView
+                    android:id="@+id/detailsPurchaseDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.ApplianceLoop.Body" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_md"
+                    android:text="@string/warranty_months_label"
+                    android:textAppearance="@style/TextAppearance.ApplianceLoop.Caption" />
+
+                <TextView
+                    android:id="@+id/detailsWarrantyMonths"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.ApplianceLoop.Body" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_md"
+                    android:text="@string/expiry_date_label"
+                    android:textAppearance="@style/TextAppearance.ApplianceLoop.Caption" />
+
+                <TextView
+                    android:id="@+id/detailsExpiryDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.ApplianceLoop.Body" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_md"
+                    android:text="@string/remaining_days_label"
+                    android:textAppearance="@style/TextAppearance.ApplianceLoop.Caption" />
+
+                <TextView
+                    android:id="@+id/detailsRemainingDays"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.ApplianceLoop.Body" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_md"
+                    android:text="@string/service_phone_label"
+                    android:textAppearance="@style/TextAppearance.ApplianceLoop.Caption" />
+
+                <Button
+                    android:id="@+id/detailsPhoneButton"
+                    style="@style/Widget.ApplianceLoop.Button"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/control_height"
+                    android:layout_marginTop="@dimen/spacing_xs"
+                    android:text="@string/no_service_phone"
+                    android:textAllCaps="false" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_lg"
+                android:text="@string/document_photos"
+                android:textAppearance="@style/TextAppearance.ApplianceLoop.Title" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_sm"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/select_bill_photo"
+                    android:textAppearance="@style/TextAppearance.ApplianceLoop.Caption" />
+
+                <ImageView
+                    android:id="@+id/detailsBillImage"
+                    android:layout_width="match_parent"
+                    android:layout_height="220dp"
+                    android:layout_marginTop="@dimen/spacing_xs"
+                    android:background="@color/white_surface"
+                    android:contentDescription="@string/bill_document"
+                    android:scaleType="centerInside" />
+
+                <Button
+                    android:id="@+id/detailsBillEditButton"
+                    style="@style/Widget.ApplianceLoop.Button"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/control_height"
+                    android:layout_marginTop="@dimen/spacing_xs"
+                    android:text="@string/edit_attach_documents"
+                    android:textAllCaps="false" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_md"
+                    android:text="@string/select_warranty_photo"
+                    android:textAppearance="@style/TextAppearance.ApplianceLoop.Caption" />
+
+                <ImageView
+                    android:id="@+id/detailsWarrantyImage"
+                    android:layout_width="match_parent"
+                    android:layout_height="220dp"
+                    android:layout_marginTop="@dimen/spacing_xs"
+                    android:background="@color/white_surface"
+                    android:contentDescription="@string/warranty_document"
+                    android:scaleType="centerInside" />
+
+                <Button
+                    android:id="@+id/detailsWarrantyEditButton"
+                    style="@style/Widget.ApplianceLoop.Button"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/control_height"
+                    android:layout_marginTop="@dimen/spacing_xs"
+                    android:text="@string/edit_attach_documents"
+                    android:textAllCaps="false" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:background="@drawable/card_surface"
+                android:padding="@dimen/spacing_md"
+                android:text="@string/alarm_delay_notice"
+                android:textAppearance="@style/TextAppearance.ApplianceLoop.Caption"
+                android:textColor="@color/text_primary" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

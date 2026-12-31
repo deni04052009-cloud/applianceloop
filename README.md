@@ -1,40 +1,69 @@
-# <App Name>
+# ApplianceLoop
 
+> **Student Name:** `<Student Name>`  
+> **Register Number:** `<Register Number>`  
 > **Chest No:** `<Chest Number>`  
 > **Platform:** Android (Flutter)  
-> **Latest Release:** `v1.0.0` — `apk/<AppName>.apk`  
-> **Status:** `<Completed / Prototype / In Progress>`
+> **Latest Release:** `v1.0.0` — `apk/applianceloop.apk`  
+> **Status:** `Prototype`
+
+---
+
+## Student Details
+
+- **Student Name:** `<Student Name>`
+- **Register Number:** `<Register Number>`
+- **Department / Class:** `<Department / Class>`
+- **Chest Number:** `<Chest Number>`
+
+---
+
+## Problem Statement
+
+Households often struggle to find appliance details quickly when an appliance stops working. Proof of purchase, warranty information, model and serial numbers, and service contact details may be stored across receipts, boxes, emails, or multiple service-provider websites.
+
+This creates delay during an urgent failure. A user may need to search for a receipt, confirm the warranty period, identify the correct model, and then find a valid service contact while the appliance is unusable. ApplianceLoop provides one offline-first place to store appliance records and proof of purchase, so users can take the next service step without unnecessary searching.
+
+---
+
+## Purpose
+
+The purpose of ApplianceLoop is to help users act quickly and confidently when a household appliance fails.
+
+- **Find proof of purchase:** Keep receipts, invoices, and purchase documents linked to each appliance.
+- **Check warranty details:** View purchase date, warranty duration, and coverage status at the point of need.
+- **Identify the appliance:** Store brand, model, serial number, category, and purchase location.
+- **Contact service quickly:** Display an authorized service number or nearby repair contact alongside the appliance.
+- **Track service history:** Record faults, service visits, repairs, and follow-up dates for future reference.
+
+---
+
+## User Journey
+
+1. **Add an appliance:** The user opens ApplianceLoop and adds an appliance name, brand, model, serial number, and category.
+2. **Record purchase details:** The user enters the purchase date, price, seller, warranty period, and service contact.
+3. **Attach proof of purchase:** The user adds or links a receipt, invoice, or purchase photo as proof for warranty claims.
+4. **Receive or review reminders:** The app highlights an approaching warranty expiry or overdue appliance maintenance where relevant.
+5. **Find the appliance after failure:** The user searches or opens the failed appliance from the dashboard and sees its important details immediately.
+6. **Verify the claim:** The user reviews the purchase date, warranty status, serial/model number, and attached proof of purchase.
+7. **Contact service:** The user taps the saved service phone or website to call or visit the service provider.
+8. **Record the outcome:** The user logs the reported issue, service visit, repair cost, and next follow-up date for a complete service history.
+
+This journey is designed to be completed with minimal steps, clear labels, and an accessible Material 3 interface. Appliance data and saved documents should remain available locally when a network connection is unavailable.
 
 ---
 
 ## Description
 
-<!-- Write a clear, engaging 6–8 line description covering:
-  1. What the app is and the real-world problem it solves.
-  2. Who the target users are.
-  3. Core workflows (what a user can actually do end-to-end).
-  4. What makes the experience smooth, safe, or practical.
-  5. Whether it runs offline/locally or connects to a backend.
-  6. The overall design approach (e.g., accessible Material 3 UI). -->
-
-`<Line 1: Introduce the app and the problem it addresses.>`
-`<Line 2: Explain who the primary users are and how they benefit.>`
-`<Line 3: Describe the core end-to-end workflow.>`
-`<Line 4: Highlight key capabilities such as search, filtering, tracking, or alerts.>`
-`<Line 5: Explain data storage/persistence and offline support.>`
-`<Line 6: Mention the UI/UX design focus (accessibility, clarity, light/dark mode).>`
-`<Line 7: Note privacy, validation, or safety safeguards included.>`
-`<Line 8: Summarize the current scope (e.g., local demo vs. live multi-user backend).>`
+ApplianceLoop is a mobile appliance records and warranty companion for households that need to act quickly when a product fails. It helps users organize proof of purchase, warranty information, model details, service contacts, and repair history in one place. The core workflow lets a user add an appliance, save purchase evidence, open it during a failure, verify warranty and identity details, and contact service without searching through scattered files. ApplianceLoop is designed as an offline-first Flutter application with local persistence and a clear, accessible Material 3 interface. The prototype currently focuses on reliable on-device record management rather than a live multi-user backend.
 
 ---
 
 ## Outcome
 
-<!-- Summarize the concrete results achieved by this application in 3–5 lines or bullets. -->
-
-- **User Impact:** `<How the app simplifies, speeds up, or improves the target task.>`
-- **Functional Deliverable:** `<Fully working Flutter prototype with X screens, local persistence, and release APK.>`
-- **Quality & Reliability:** `<Verified with flutter analyze, unit/widget tests, and device/emulator testing.>`
+- **User Impact:** Users can find purchase evidence and service details quickly instead of searching scattered records during an appliance failure.
+- **Functional Deliverable:** A working Flutter prototype with appliance records, purchase details, service contacts, warranty tracking, and local persistence.
+- **Quality & Reliability:** The application is verified with Flutter static analysis, widget tests, and device or emulator testing.
 
 ---
 
@@ -165,3 +194,110 @@ Copy the generated APK from `Source-Code/build/app/outputs/flutter-apk/app-relea
 
 Every milestone is tracked using a two-commit progression workflow.  
 View the full history in [CHANGELOG.md](CHANGELOG.md).
+
+---
+
+## Number Algorithm
+
+1. Launch the app and open the appliance dashboard.
+2. Load all locally saved appliances and their latest expiry status.
+3. Search for an appliance by name, brand, model, category, or serial number; if no match is found, show an empty-state message.
+4. Select **Add Appliance** to create a record or open an existing appliance to edit it.
+5. Enter appliance details, purchase date, warranty duration, proof of purchase, and service contact information.
+6. Validate the entered fields. If a required field is missing or a date, number, phone number, or document reference is invalid, show the specific error and return to the affected field.
+7. When validation succeeds, calculate the warranty expiry date from the purchase date and warranty duration.
+8. Determine the expiry status: **Active** when the expiry date is in the future, **Expiring Soon** within the configured reminder period, or **Expired** when the expiry date has passed.
+9. Save the appliance record and proof document reference in local storage.
+10. Update the dashboard, search index, and reminder list with the saved appliance.
+11. On app launch or dashboard refresh, repeat expiry calculations and show relevant warranty reminders.
+12. Open an appliance record to retrieve and verify its proof of purchase, model, serial number, warranty status, and service contact.
+13. Tap the service phone number to launch the device call app, or use the saved service website if no phone number is available.
+14. Record the service visit, fault, repair cost, and follow-up date if the user chooses to update service history.
+15. To remove an appliance, request confirmation, delete the record and its unshared document reference, and return to the dashboard.
+
+## Plain-Text Flowchart
+
+```text
+[App Launch]
+     |
+     v
+[Load Local Appliance Records]
+     |
+     v
+[Calculate and Refresh Warranty Status]
+     |
+     v
+[Show Dashboard + Reminders]
+     |
+     +----------------------+----------------------+
+     v                      v                      v
+[Search Appliance]       [Add Appliance]       [Select Appliance]
+     |                      |                      |
+     v                      v                      v
+[Match Found?]--------> [Enter/Edit Details] <--------|
+     |                      |
+     | No                   v
+     v                 [Validate Fields]
+[Show Empty State]            |
+     |                   Valid? ----No---->
+     |                    |                 [Show Error]
+     |                    |                    |
+     |                   Yes                   |
+     |                    v                    |
+     |       [Calculate Warranty Expiry]        |
+     |                    |                    |
+     |                    v                    |
+     |       [Determine: Active /             |
+     |        Expiring Soon / Expired]         |
+     |                    |                    |
+     |                    v                    |
+     |             [Save Appliance]            |
+     |                    |                    |
+     |                    v                    |
+     |       [Update Dashboard & Reminders] <--+
+     |
+     v
+[Open Appliance]
+     |
+     v
+[Retrieve Proof of Purchase + Warranty Details]
+     |
+     v
+[Service Action]
+     |
+     +------------------+------------------+
+     v                  v                  v
+[Call Service]     [Open Website]     [Edit / Delete]
+     |                  |                  |
+     v                  v                  v
+[Log Service Visit] [Log Service Visit] [Delete Only After Confirmation]
+     |                  |
+     +--------+---------+
+              |
+              v
+     [Save History / Return to Dashboard]
+```
+
+---
+
+## Native Technology & Demo Script
+
+ApplianceLoop is a native Android application implemented in Kotlin and XML layouts. It uses app-local SQLite storage for appliance records and private app storage for bill and warranty-card images. It does not use web code, web views, HTML, JavaScript, or a remote web backend.
+
+### Debug APK
+
+- **Exact file:** `C:\Users\KPRCAS.DESKTOP-JO8VU8U\Downloads\applicanloop\greatest\apk\applianceloop.apk`
+- **Repository link:** [`apk/applianceloop.apk`](apk/applianceloop.apk)
+- **Size:** 960,442 bytes
+- **Signature:** Verified with `apksigner`; APK Signature Scheme v2 confirmed; this is a debug-signed APK.
+- **Build status:** `assembleDebug` completed successfully.
+
+### Installation
+
+1. Copy `applianceloop.apk` to the Android phone or keep it in the repository.
+2. Enable **Install unknown apps** for the file browser or browser used to open the APK.
+3. Open `applianceloop.apk` and tap **Install**.
+4. If ADB is available:
+   ```powershell
+   adb install -r "C:\Users\KPRCAS.DESKTOP-JO8VU8U\Downloads\applicanloop\greatest\apk\applianceloop.apk"
+   ```

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="appliance_statuses">
+        <item>All warranties</item>
+        <item>Active</item>
+        <item>Expiring soon</item>
+        <item>Expired</item>
+    </string-array>
+</resources>
